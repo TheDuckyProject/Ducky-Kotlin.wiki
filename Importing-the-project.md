@@ -1,6 +1,6 @@
 # Introduction
 
-There will be times you want to add your new features to Ducky and don't know how to import the project. In these hard times, this page is your solution.
+There will be times you want to add new features to Ducky and don't know how to import the project. In these hard times, this page is your solution.
 
 
 ### Important!
