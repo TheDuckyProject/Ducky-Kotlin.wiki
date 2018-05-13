@@ -29,4 +29,4 @@ IntelliJ IDEA is our preferred IDE. Follow these steps to load the project:
 
 ## Eclipse
 
-### TODO
+**TODO**
